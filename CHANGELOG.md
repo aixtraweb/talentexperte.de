@@ -2,6 +2,8 @@
 
 ## 2026-10-21 — Schlichte Gutscheinvorlage und Betriebsablauf festgehalten
 
+- Neutrale AcroForm-Masterdatei unter `output/pdf/TALENTEXPERTE-Gutschein-Vorlage.pdf` ergänzt: vier leere Felder für Name, Datum, Gutschein-Nummer und Guthaben. Reproduzierbarer Generator unter `scripts/create-voucher-template.py`; Ausfüllen nur in privater Kopie.
+- PDF-Prüfung: eine Seite, vier leere kanonische Formularfelder samt Widgets; Speichern/Wiederöffnen mit synthetischen Testwerten und Umlauten sowie visuelle Kontrolle von leerer und ausgefüllter Fassung.
 - `docs/VOUCHER-WORKFLOW.md`: freigegebener A4-Brief mit Logo, konkreten Layoutmaßen, neutraler Textvorlage und Ablauf für Prüfung, Ausstellung, private Ablage, Begleitmail, Versandnachweis und manuelle Einlösung.
 - Standard in Handbuch, Designsystem, Inhaltsleitfaden, Entscheidungen und Dokumentationsinventar verknüpft. Aufwendige Querformatgestaltung ist kein Standard.
 - Klare Trennung von persönlichen Guthaben und Sponsorcodes sowie von Ausstellung, Versand und Einlösung. Betreiberänderungen am Entwurf und eigener Versand werden berücksichtigt.

@@ -6,11 +6,24 @@ Geltungsbereich: persönliche TALENTEXPERTE-Gutscheine für Campguthaben; keine 
 
 ## Verbindlicher Einstieg
 
+**Direkt verwenden:** [Neutrale, ausfüllbare Gutscheinvorlage (PDF)](../output/pdf/TALENTEXPERTE-Gutschein-Vorlage.pdf). Sie enthält genau vier leere Formularfelder: Name, Datum, Gutschein-Nummer und Guthaben. Sie ist die wiederverwendbare Masterdatei ohne Kundendaten; eine erneute Gestaltung ist nicht nötig.
+
 **Bestätigt:** Für neue Gutscheine direkt die nachstehende schlichte Briefvorlage verwenden. Standard ist ein einseitiges PDF auf weißem A4-Hochformat mit TALENTEXPERTE-Logo und kurzer persönlicher Begleitmail. Kein Campfoto, schwarzes Querformat, Werbemotiv, QR-Code oder Türkis. Eine reine E-Mail ersetzt den PDF-Gutschein nur auf ausdrücklichen Wunsch.
 
 Diese Entscheidung wurde am 21.10.2026 nach Vergleich mit älteren Gutscheinen und anschließender Freigabe der schlichten Fassung bestätigt. Die später gefundene aufwendige Querformatvorlage ist **kein Standard**. Nicht bei jeder Anfrage erneut nach einem Design suchen.
 
 **Historische Belege:** Mehrere schlichte PDF-/Pages-Vorlagen von 2021–2024 liegen lokal unter `~/Library/Mobile Documents/com~apple~CloudDocs/04-TALENTEXPERTE/Gutscheine/` und im Unterordner `Google Drive/Gutscheine/` von `04-TALENTEXPERTE`. Eine geprüfte Mail vom 23.03.2024 belegt PDF-Anhang plus kurze Begleitmail. Diese Archive enthalten personenbezogene Daten; nicht nach Git oder auf die Website kopieren. Historische Adressen, Telefonnummern, Unterschriften und Trainingsangebote nicht ungeprüft übernehmen.
+
+## Masterdatei ausfüllen und erhalten
+
+1. PDF **zuerst duplizieren** und die Arbeitskopie privat unter `steuerberater/gutscheine/JJJJ-MM-TT/` speichern. Die neutrale Masterdatei unter `output/pdf/` niemals mit Kundendaten speichern oder versenden.
+2. In Vorschau oder einem PDF-Reader mit Formularunterstützung vier Felder ausfüllen: `name` (vollständiger Name), `datum` (TT.MM.JJJJ), `gutschein_nummer` (geprüfte eindeutige Referenz), `guthaben` (Umfang **mit Einheit**, etwa „3 volle Camptage“ oder ausdrücklich freigegebener Eurobetrag). Datum bis 10, Nummer bis 32, Name/Guthaben bis 50 Zeichen; Name und Guthaben sind mehrzeilig. Bei längeren Angaben nichts stillschweigend kürzen, sondern eine passende individuelle Kopie erstellen.
+3. Speichern, schließen und erneut öffnen. Alle vier Werte und die vollständige Darstellung prüfen. Keine Testwerte oder leeren Pflichtfelder versenden. PDF-Reader erzwingen Pflichtfelder beim Speichern nicht zuverlässig; deshalb bleibt diese Prüfung notwendig.
+4. Die neutralen Sätze beziehen sich auf Name und Guthaben im Kopf. Persönliche Anrede, Genesungswünsche und weitere Erläuterungen gehören in die Begleitmail; Herkunft und Bewilligung werden in Supabase dokumentiert. So sind keine weiteren Textstellen oder Unterschriften zu ersetzen. Die ausführliche Brieftextvorlage unten bleibt für ausdrücklich individuell formulierte Gutscheine verfügbar.
+
+**Technik:** Einseitiges AcroForm-PDF; feste Texte in eingebettetem Arial, die vier editierbaren Felder in der PDF-Standardschrift Helvetica für Reader-Kompatibilität. Keine Kundendaten, versteckten Alttexte oder persönlichen Unterschriften. Die Masterdatei ist intern versioniert und wird von der Website-Allowlist nicht veröffentlicht. Ausgefüllte Kopien bleiben ausschließlich in der privaten Ablage.
+
+**Reproduktion:** [`scripts/create-voucher-template.py`](../scripts/create-voucher-template.py) erzeugt ausschließlich die leere Masterdatei und prüft ihre vier Felder. Mit Python einschließlich `reportlab` und `pypdf` aus den verfügbaren Codex-Workspace-Abhängigkeiten ausführen: `python3 scripts/create-voucher-template.py`. Der Generator verwendet lokal installiertes Arial unter `/System/Library/Fonts/Supplemental/Arial.ttf`; fehlt es, bricht er vor einer Änderung ab. Er ist kein Ausfüllskript und darf keine Kundendaten erhalten.
 
 ## Reproduzierbare PDF-Gestaltung
 
@@ -30,6 +43,8 @@ Diese Entscheidung wurde am 21.10.2026 nach Vergleich mit älteren Gutscheinen u
 Text umbrechen, wenn Namen oder Erläuterungen länger sind; keine feste Zeichenposition überlaufen lassen. Absätze mindestens 14 pt voneinander trennen. Keine Schriftverkleinerung zum Erzwingen einer Seite. Keine privaten Geburtstage, Wohnanschriften oder medizinischen Details hinzufügen. Arial ist die belegte Briefschrift; die Display-Schrift der Website ist hier nicht anzuwenden.
 
 PDF mit eingebetteter Schrift erzeugen, Text extrahieren und die gerenderte Seite visuell prüfen. Vorhandene lokale PDF-Werkzeuge verwenden; kein neues Designsystem erforderlich. Persönliche handschriftliche Unterschriften niemals aus alten Gutscheinen kopieren. Eine vom Betreiber ergänzte Unterschrift und dessen finale Anhangsfassung erhalten.
+
+Die neutrale Formularfassung übernimmt Kopf und Briefgestaltung. Ihre vier Felder beginnen bei x=225, sind 325 pt breit und liegen bei y=640 (Datum), 599 (Name), 558 (Nummer), 503 (Guthaben). Datum/Nummer sind 24 pt, Name/Guthaben 36 pt hoch. Der neutrale Brieftext beginnt bei y=461. Diese Fassung benötigt keine zusätzliche Anrede oder Herkunftszeile im PDF.
 
 ## Ausfüllbare Textvorlage: Camptage
 
