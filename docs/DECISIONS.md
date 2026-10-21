@@ -344,3 +344,11 @@ Die Absage bleibt sichtbar auf Website und Elternformular; sie ist auch im Event
 Status: akzeptiert, ausdrücklicher Betreiberauftrag.
 
 Die Kinder können täglich zwischen 09:00 und 10:00 Uhr ankommen; Ankunft ab 09:00 Uhr. Die bisherige Aufforderung zu 08:45 Uhr entfällt auf Website, Bestätigung und PDFs. Die Packliste nennt Fußballschuhe ohne Kunstrasen-/Schienbeinschoner-Vorgabe. Während der Campzeit 09:00–15:00 Uhr ist die Erreichbarkeit stark eingeschränkt. Bei Erkrankung oder Nichtteilnahme sollen Eltern kurz informieren.
+
+## 2026-10-21 – Schlichte persönliche Gutscheine als Standard
+
+Status: akzeptiert, ausdrückliche Betreiberfreigabe nach Archivvergleich.
+
+Persönliche Gutscheine werden als einseitige weiße A4-Briefe mit TALENTEXPERTE-Logo, Datum, Name, eindeutiger Referenz, bestätigtem Guthaben und Einlösungshinweis erstellt. Die schlichte Form wurde ausdrücklich bestätigt; Fotomotiv und dunkles Querformat wurden verworfen. Die Standardbedingungen sind unbefristete Gültigkeit und Übertragbarkeit; alte zusätzliche Trainingsangebote werden nicht automatisch übernommen.
+
+Der [Gutscheinablauf](VOUCHER-WORKFLOW.md) enthält die wiederverwendbare Textvorlage und Layoutmaße. Versand erfolgt nach ausdrücklichem Auftrag mit kurzer freundlicher Begleitmail und PDF-Anhang über eine bestätigte TALENTEXPERTE-Identität. Betreiberänderungen und selbst ausgeführter Versand sind zu berücksichtigen, um Doppelversand zu verhindern. Ausstellung, nachgewiesener Versand und Einlösung werden getrennt in den privaten Betriebsdaten dokumentiert. Personenbezogene PDFs und Nachrichten bleiben außerhalb von Git und Website-Deployment.

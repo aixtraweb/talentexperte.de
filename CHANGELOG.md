@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-10-21 — Schlichte Gutscheinvorlage und Betriebsablauf festgehalten
+
+- `docs/VOUCHER-WORKFLOW.md`: freigegebener A4-Brief mit Logo, konkreten Layoutmaßen, neutraler Textvorlage und Ablauf für Prüfung, Ausstellung, private Ablage, Begleitmail, Versandnachweis und manuelle Einlösung.
+- Standard in Handbuch, Designsystem, Inhaltsleitfaden, Entscheidungen und Dokumentationsinventar verknüpft. Aufwendige Querformatgestaltung ist kein Standard.
+- Klare Trennung von persönlichen Guthaben und Sponsorcodes sowie von Ausstellung, Versand und Einlösung. Betreiberänderungen am Entwurf und eigener Versand werden berücksichtigt.
+- Dokumentationsänderung ohne Website-, Datenbank- oder Versandänderung. Relative Links, Diff, Datenschutz und Ausschluss der privaten PDF-Ablage aus Git/Deployment geprüft. Bestehende offene Sponsor-Rolloutfrage bleibt unverändert; automatische persönliche Gutscheinverwaltung wird nicht behauptet.
+
 ## 2026-10-17 — Ankunft und Campinformationen vereinheitlicht
 
 - Startseite samt FAQ-Schema, Bestätigungsseite und PDF-Ausgabe: Ankunft ab 09:00 Uhr, täglich zwischen 09:00 und 10:00 Uhr möglich.

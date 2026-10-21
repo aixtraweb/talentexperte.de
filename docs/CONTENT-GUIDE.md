@@ -104,6 +104,7 @@ Geltungsbereich: Website, Formulare, E-Mails, PDFs, Social Media und GEO-Inhalte
 - Keine unnötigen Entschuldigungen, Emojis oder Floskeln.
 - Namen/Anrede korrekt; Signaturdaten nicht erfinden.
 - Keine E-Mail senden, archivieren, löschen oder labeln ohne ausdrücklichen Auftrag.
+- Persönliche Gutscheine: [schlichte PDF- und Begleitmail-Vorlage](VOUCHER-WORKFLOW.md) verwenden. Guthaben klar nennen, bei Krankheit gute Besserung wünschen, Einlösung erklären; keine medizinischen Details. PDF-Ausstellung, Versand und Einlösung bleiben getrennte Schritte.
 
 ## Offene Inhaltskonflikte
 

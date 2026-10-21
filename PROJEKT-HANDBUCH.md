@@ -219,6 +219,10 @@ Nicht umbenennen oder verschieben, sofern die Aufgabe es nicht ausdrücklich ver
 - keine unnötigen Entschuldigungen oder Formulierungen wie „ich wollte mal fragen“
 - standardmäßig Betreff und vollständigen Mailtext liefern
 
+### Persönliche Gutscheine
+
+**Betreiberentscheidung vom 21.10.2026:** Direkt die [schlichte Gutscheinvorlage und den Ablauf](docs/VOUCHER-WORKFLOW.md) verwenden: einseitiger weißer A4-Brief mit Logo, persönlichem Text und kurzer Begleitmail mit PDF-Anhang. Keine Fotogestaltung oder dunkle Querformatvorlage. Anspruch, bestehendes Guthaben und Zahlung prüfen; Ausstellung, Versand und Einlösung getrennt dokumentieren. Persönliche Gutscheine sind keine Sponsorcodes. Details, Textbaustein, Maße, private Ablage und Versandprüfung stehen ausschließlich im verlinkten Fachablauf.
+
 ### Verbindliche Trennung von TALENTEXPERTE und AIXTRA-WEB
 
 **Bestätigte Betreiberentscheidung, präzisiert am 20. Juli 2026:** TALENTEXPERTE ist in sämtlichen betrieblichen und öffentlichen Vorgängen strikt von AIXTRA-WEB zu trennen. Einzige Ausnahme ist der bestätigte Git-Remote `github.com/aixtraweb/talentexperte.de`, der als korrekter Repository-Speicher verwendet wird.
@@ -581,6 +585,7 @@ Ein Git-Push ist kein Deployment. Ein Website-Deployment ist keine Freigabe für
 | `docs/DECISIONS.md` / `docs/OPEN-QUESTIONS.md` | verbindliche Entscheidungen und offene Klärungen |
 | `docs/DOCUMENTATION-INVENTORY.md` | geprüfte Bewertung der gesamten Dokumentation |
 | `docs/PAYMENT-INQUIRY-WORKFLOW.md` | verbindlicher Live-Abgleich einzelner Zahlungsrückfragen in Supabase, Stripe und Dashboard |
+| `docs/VOUCHER-WORKFLOW.md` | schlichte persönliche Gutscheinvorlage, Ausstellung, Versandnachweis und manuelle Einlösung |
 
 ## 19. Standard-Checklisten für künftige Aufgaben
 

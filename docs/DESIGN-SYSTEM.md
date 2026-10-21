@@ -12,6 +12,10 @@ Geltungsbereich: öffentliche Seiten, Formulare, Bestätigungen und Admin-Dashbo
 - **Bestätigt:** echte Campfotos haben Vorrang vor generischen oder künstlich wirkenden Motiven.
 - **Bestätigt:** große kondensierte Headlines, klare Karten, kurze Wege zur Anmeldung.
 
+## Persönliche Gutschein-PDFs
+
+**Bestätigt am 21.10.2026:** Gutscheine verwenden die [schlichte Briefvorlage](VOUCHER-WORKFLOW.md): weißes A4-Hochformat, Logo, dezente rote Linie, Arial und persönlicher Brieftext. Die dunkle Website-Gestaltung, Display-Schrift, Campfotos und Türkis werden dafür nicht übernommen. Maße und Textvorlage sind im Fachablauf verbindlich festgehalten.
+
 ## Logos
 
 | Variante | Pfad | Bestätigte Nutzung |
