@@ -114,7 +114,8 @@ Wichtig:
 - Inklusive: Training, Spiele/Turniere, Mittagessen, Getränke, Obst, Urkunde, Erinnerungsfoto und Medaille
 - Camp-Ort: Kunstrasenplatz am Branderhofer Weg, 52066 Aachen-Burtscheid
 - Kontakt: `kontakt@talentexperte.de`
-- Telefon/WhatsApp: `+49 1523 4678108`
+- Telefon/WhatsApp von Elias Medina: `+49 1573 7934429`
+- Inhaberwechsel zum 01.01.2027 von Alejandro Medina auf Elias Medina. [Kundenakte mit Übergabestand und offenen Aufgaben](docs/KUNDENAKTE.md)
 - Website: `https://www.talentexperte.de`
 - Instagram: `https://instagram.com/talentexperte`
 
