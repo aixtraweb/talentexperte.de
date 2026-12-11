@@ -39,12 +39,19 @@ Vertragsausfertigungen, Steuerunterlagen, Kontodaten und personenbezogene Überg
 
 | Stand im Repository | Noch offen |
 |---|---|
-| `032c43d` – Terminvorschau 2027, FAQ und strukturierte Daten | Platzzuweisung, Preis und Zahlungsweg vor Buchungsfreigabe prüfen. Beim Abgleich am 11.12.2026 waren alle vier Camps in Supabase archiviert. |
-| `c781dbb` – Inhaber, Kontakt, Telefon- und WhatsApp-Links, Impressum, Datenschutz, Bestätigungen und drei FAQ-PDFs aktualisiert | Vor Veröffentlichung zum Wechsel die Betreiberangaben prüfen. Die bisherige Umsatzsteuer-ID wurde entfernt. |
+| `032c43d` – Terminvorschau 2027, FAQ und strukturierte Daten | Platzzuweisung, Preis und Zahlungsweg vor Buchungsfreigabe prüfen. Beim Abgleich am 12.12.2026 waren alle vier Camps in Supabase archiviert. |
+| `c781dbb` – Inhaber, Kontakt, Telefon- und WhatsApp-Links, Impressum, Datenschutz, Bestätigungen und drei FAQ-PDFs aktualisiert | Vorbereitung auf den Wechsel. Für die Veröffentlichung im Dezember gilt die Korrektur in `09cd52b`. |
 
 Die Vorschau umfasst 30.03.–02.04., 19.–22.07., 23.–26.08. und 25.–28.10.2027, jeweils vier Tage von 09:00 bis 15:00 Uhr. Wegen Ostermontag beginnt das Ostercamp am Dienstag.
 
 - [ ] **Technik** – Die bisherige Nummer steht noch in `supabase/functions/_shared/talentexperte-email-signature.ts` und `scripts/create-voucher-template.py`. Vor der nächsten Verwendung Vorlagen und erzeugte Ausgaben prüfen und aktualisieren.
-- [ ] **Veröffentlichung** – Für die beiden Website-Commits ist kein Deployment dokumentiert. Vor dem Ausrollen Live-Stand prüfen. Website, Supabase-Funktionen und Buchungsfreigabe getrennt behandeln.
+- [ ] **Zum 01.01.2027** – Nach bestätigter Übergabe Impressum einschließlich Umsatzsteuer-ID, Datenschutz, Bestätigungs-PDF, Startseite, JSON-LD und `llms.txt` erneut prüfen, umstellen und veröffentlichen. Keine automatische Umschaltung.
+
+### Veröffentlichung am 12.12.2026
+
+- `09cd52b` ist auf www.talentexperte.de live. Alejandro bleibt bis zum Wechsel als Inhaber ausgewiesen. Die neue Nummer und die vier geplanten Camps sind veröffentlicht. Die Anmeldung bleibt geschlossen.
+- Elf öffentliche Dateien gezielt übertragen. Der vollständige Probelauf hätte zusätzlich unbearbeitete Herbstcamp-Fotos und eine Affinity-Datei veröffentlicht. Diese Dateien blieben lokal. Keine Änderung an Supabase oder Stripe.
+- Geprüftes Serverbackup vor dem Upload im TALENTEXPERTE-Backupverzeichnis: `backup_2026-12-12_00-44-12_pre_09cd52b.tar.gz`.
+- Alle elf Dateien sowie CSS, Titelbild, robots.txt und Sitemap lieferten HTTP 200 und stimmten bytegenau mit dem lokalen Stand überein. Deployment-Sicherheitstests bestanden. HSTS und X-Content-Type-Options fehlen im Hosting-Profil. Bei 320 px ragt der Link zur erneuten Anforderung auf der Bestätigungsseite ohne Token über den Rand.
 
 Weitere Betriebsregeln stehen im [Projekt- und Betriebshandbuch](../PROJEKT-HANDBUCH.md).
