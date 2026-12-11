@@ -283,7 +283,7 @@ def build():
 
     contact = Table(
         [[
-            Paragraph("<b>Fragen zum Camp?</b><br/>kontakt@talentexperte.de<br/>WhatsApp: 01523 4678108<br/>Während der Campzeit von 09:00 bis 15:00 Uhr sind wir nur stark eingeschränkt erreichbar.", small),
+            Paragraph("<b>Fragen zum Camp?</b><br/>kontakt@talentexperte.de<br/>WhatsApp: 01573 7934429<br/>Während der Campzeit von 09:00 bis 15:00 Uhr sind wir nur stark eingeschränkt erreichbar.", small),
             Paragraph(
                 "<b>Trainingsadresse</b><br/>JSC Blau-Weiß Aachen 1946 e.V.<br/>Branderhofer Weg, 52066 Aachen",
                 body,

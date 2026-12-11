@@ -11,8 +11,8 @@ Geltungsbereich: JSON-LD in `index.html` und `anmeldung.html`
 | Typ | `@id`/Umfang | Status |
 |---|---|---|
 | `LocalBusiness` + `SportsActivityLocation` | `/#localbusiness` | eingebunden |
-| `Person` Alejandro Medina | `/#inhaber-alejandro-medina` | eingebunden |
-| `Person` Elias Medina | `/#trainer-elias-medina` | eingebunden |
+| `Person` Alejandro Medina (Gründer) | `/#gruender-alejandro-medina` | eingebunden |
+| `Person` Elias Medina (Inhaber und Cheftrainer) | `/#trainer-elias-medina` | eingebunden |
 | `Organization` | `/#organization` | eingebunden |
 | `WebSite` | `/#website` | eingebunden |
 | Keine `Event` | Terminvorschau 2027 ohne Buchungsfreigabe | ausstehend |
