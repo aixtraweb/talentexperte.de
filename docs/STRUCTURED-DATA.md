@@ -1,6 +1,6 @@
 # Strukturierte Daten
 
-Stand: 26. September 2026
+Stand: 11. Dezember 2026
 Dokumentationsstatus: bestätigt durch lokale JSON-Parse-Prüfung; nicht live validiert
 Geltungsbereich: JSON-LD in `index.html` und `anmeldung.html`
 
@@ -15,7 +15,7 @@ Geltungsbereich: JSON-LD in `index.html` und `anmeldung.html`
 | `Person` Elias Medina | `/#trainer-elias-medina` | eingebunden |
 | `Organization` | `/#organization` | eingebunden |
 | `WebSite` | `/#website` | eingebunden |
-| zwei `Event` | Herbst I/II 2026 (vergangene Camps am 26.09.2026 entfernt) | eingebunden |
+| Keine `Event` | Terminvorschau 2027 ohne Buchungsfreigabe | ausstehend |
 | `FAQPage` | `/#faq` | eingebunden |
 
 ### `anmeldung.html`
@@ -23,18 +23,18 @@ Geltungsbereich: JSON-LD in `index.html` und `anmeldung.html`
 | Typ | Umfang | Status |
 |---|---|---|
 | `WebPage` | Anmeldeseite | eingebunden |
-| zwei `Event` | Herbst I/II 2026, mit Kampagnenbildern | eingebunden |
+| Keine `Event` | Terminvorschau 2027 ohne Buchungsfreigabe | ausstehend |
 | `BreadcrumbList` | Startseite → Anmeldung | eingebunden |
 
 ## Datenquellen
 
 - **Bestätigt:** Markendaten, Personenrollen, Kontakt und Standort sind derzeit statisch im HTML.
-- **Bestätigt:** Eventdaten und Offers sind derzeit statisch in beiden HTML-Dateien dupliziert.
+- **Bestätigt:** Für die Vorschau 2027 entfallen die abgelaufenen Events und Offers. Bei Freischaltung beide Seiten aktualisieren.
 - **Bestätigt:** sichtbare Campauswahl lädt dynamisch aus Supabase.
 - **Risiko:** JSON-LD aktualisiert sich nicht automatisch mit Supabase und kann abweichen.
 - **Regel seit 26.09.2026:** nur buchbare/kommende Camps als `Event` führen; vergangene Camps entfernen statt `EventCompleted` (kein gültiger schema.org-`eventStatus`).
 - `aggregateRating.ratingCount` = sichtbare Google-Rezensionszahl (aktuell 43, statisch). Bei neuen Bewertungen sichtbare Angaben auf Startseite/Anmeldung und JSON-LD gemeinsam ändern.
-- `FAQPage` enthält zusätzlich „Wann finden die Herbstcamps 2026 in Aachen statt?“ (sichtbar in der FAQ).
+- `FAQPage` enthält zusätzlich „Wann finden die Fußballcamps 2027 in Aachen statt?“ (sichtbar in der FAQ).
 
 ## Verbindliche Regeln
 
@@ -86,6 +86,6 @@ Zusätzlich nach Veröffentlichung Google Rich Results Test beziehungsweise Sche
 ## Offene Punkte
 
 - **Offen:** aktueller Live-Validierungsstatus und Rich-Result-Berichte.
-- **Offen:** ob Eventpreise dauerhaft 149 EUR bleiben; Supabase entscheidet.
+- **Offen:** Preis und Verfügbarkeit zur Freischaltung; Supabase entscheidet.
 - **Offen:** ob Bewertungsanzahl/Rating als Markup fachlich und richtlinienkonform gepflegt werden soll.
 - **Empfehlung:** Eventdaten künftig aus einer kontrollierten Quelle generieren, ohne einen neuen Build-Schritt einzuführen, bevor Wartungs- und Deploymentprozess geklärt sind.
