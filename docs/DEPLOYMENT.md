@@ -60,7 +60,7 @@ Nicht öffentlich: Markdown, `scripts/`, `supabase/`, Paketdateien, Logs, Drafts
 
 - Startseite, Anmeldung, Rechtstexte, CSS, robots, Sitemap und betroffene Seiten mit HTTP 200 prüfen.
 - interne Pfade (`/package.json`, `/supabase/…`, `/scripts/…`, Markdown, Backups) müssen 403/404 liefern.
-- 14.12.2026, a985ba9. In 15 HTML-Dateien und der Nginx-Vorlage entfallen die Elfsight-Freigaben. Der Probelauf betrifft ausschließlich diese 15 HTML-Dateien. Die Serverkonfiguration bleibt unverändert. Veröffentlichung offen.
+- 14.12.2026, a985ba9. In 15 HTML-Dateien und der Nginx-Vorlage entfallen die Elfsight-Freigaben. Der Probelauf betrifft ausschließlich diese 15 HTML-Dateien. 15 HTML-Dateien veröffentlicht und öffentlich bytegenau geprüft. Serverkonfiguration unverändert. Sicherung csp-20261214T173948Z.
 - CSP vorhanden; Hosting-Header prüfen.
 - Hash/Dateiinhalt betroffener Artefakte bei hohem Risiko vergleichen.
 - Anmeldung/Formular nur mit kontrolliertem Testfall prüfen; keine echte Kommunikation unbeabsichtigt auslösen.
