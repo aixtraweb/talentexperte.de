@@ -604,7 +604,7 @@ html{overflow-x:clip}
 /* Fokus auf hellem Grund */
 .theme-light :where(a,button):focus-visible{outline:3px solid var(--red);outline-offset:3px}
 
-/* Instagram-Feed (lokal, ersetzt Elfsight seit 27.09.2026; Inhalt generiert von scripts/instagram-sync.mjs) */
+/* Instagram-Feed (lokal, Inhalt generiert von scripts/instagram-sync.mjs) */
 .insta-feed{min-height:0;overflow:visible}
 .insta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .insta-post{position:relative;display:block;border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:4/5;background:#e7e0d5;box-shadow:0 6px 20px rgba(28,25,23,.1)}
